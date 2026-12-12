@@ -78,3 +78,4 @@ def scale_animation(self, selectionList, startFrame, endFrame):
       cmds.setKeyframe(object, time=frame, attribute='scaleX', value=random.uniform(self.scale_minX.value(), self.scale_maxX.value()))
       cmds.setKeyframe(object, time=frame, attribute='scaleY', value=random.uniform(self.scale_minY.value(), self.scale_maxY.value()))
       cmds.setKeyframe(object, time=frame, attribute='scaleZ', value=random.uniform(self.scale_minZ.value(), self.scale_maxZ.value()))
+# correction
